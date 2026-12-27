@@ -1,0 +1,48 @@
+/* Skills section heading and compact category bands. */
+.skills-bands-section { width: 100%; margin: 0 auto; }
+.skills-bands-section .section-heading { margin-bottom: 20px; }
+.skills-bands-section .section-heading h2 { color: var(--text); }
+.skills-bands-section .section-heading p { max-width: 290px; margin: 0 0 3px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+
+.skills-bands-container { display: flex; flex-direction: column; gap: 6px; width: 100%; }
+.skills-band {
+  display: grid; grid-template-columns: 195px 1px minmax(0, 1fr); align-items: center;
+  gap: 11px; min-width: 0; padding: 6px 11px;
+  border: 1px solid var(--line); border-radius: 7px; background: var(--surface);
+  transition: border-color .2s ease, background .2s ease;
+}
+.skills-band:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); background: var(--surface2); }
+.skills-band-heading { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.skills-band-category-icon {
+  display: grid; flex: 0 0 27px; width: 27px; height: 27px; place-items: center;
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); border-radius: 6px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent);
+}
+.skills-band-category-info { min-width: 0; }
+.skills-band-category-info h3 { margin: 0; color: var(--text); font-size: 11px; font-weight: 600; line-height: 1.3; }
+.skills-band-category-info span { display: block; margin-top: 2px; color: var(--muted); font-size: 8px; line-height: 1.2; }
+.skills-band-divider { width: 1px; height: 23px; background: linear-gradient(to bottom, transparent, var(--accent), transparent); opacity: .4; }
+.skills-band-technologies { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 6px; min-width: 0; }
+.skills-band-tech { display: inline-flex; align-items: center; gap: 4px; min-height: 21px; padding: 2px 3px; border-radius: 4px; transition: background .2s ease, transform .2s ease; }
+.skills-band-tech:hover { transform: translateY(-1px); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.skills-band-logo { display: grid; flex: 0 0 17px; width: 17px; height: 17px; place-items: center; color: var(--accent); }
+.skills-band-logo img { width: 17px; height: 17px; object-fit: contain; }
+.skills-band-logo svg { display: block; }
+.skills-band-tech span { color: var(--muted); font-size: 9px; font-weight: 500; line-height: 1.2; white-space: nowrap; }
+
+@media (max-width: 850px) {
+  .skills-band { grid-template-columns: 170px 1px minmax(0, 1fr); gap: 9px; padding: 6px 9px; }
+  .skills-band-technologies { gap: 2px 5px; }
+}
+
+@media (max-width: 650px) {
+  .skills-bands-section .section-heading { display: block; margin-bottom: 18px; }
+  .skills-bands-section .section-heading p { margin-top: 9px; }
+  .skills-band { grid-template-columns: 1fr; gap: 6px; padding: 8px 10px; }
+  .skills-band-divider { width: 100%; height: 1px; background: linear-gradient(90deg, transparent, var(--accent), transparent); }
+  .skills-band-technologies { gap: 3px 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skills-band, .skills-band-tech { transition: none; }
+}

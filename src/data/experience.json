@@ -1,0 +1,21 @@
+
+[
+  {
+    "role": "Senior Consultant (C1)",
+    "company": "Capgemini",
+    "period": "Sep 2026 — Present",
+    "note": "Working as a Senior Consultant, contributing to enterprise technology and software engineering initiatives."
+  },
+  {
+    "role": "Software Engineer",
+    "company": "Irdeto Technology India Private Limited",
+    "period": "May 2025 — Aug 2026",
+    "note": "Developed Smart TV OTT application features using React.js, TypeScript, Java and Spring Boot. Worked on REST API integration, device configuration management, device activation and multilingual support. Leveraged AI-assisted development tools for debugging, code reviews, refactoring and testing."
+  },
+  {
+    "role": "Full Stack Engineer",
+    "company": "Nagarro Software Pvt Ltd",
+    "period": "Jan 2020 — May 2025",
+    "note": "Designed and developed scalable enterprise applications using React.js, TypeScript, Java, Spring Boot and MySQL. Built Spring Boot microservices, reusable React components, integrated OpenAI APIs and delivered features from development through production support."
+  }
+]

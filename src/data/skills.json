@@ -1,0 +1,96 @@
+[
+  {
+    "group": "Backend Development",
+    "icon": "server",
+    "items": [
+      { "name": "Java", "icon": "java" },
+      { "name": "Spring Boot", "icon": "springboot" },
+      { "name": "Hibernate", "icon": "hibernate" },
+      { "name": "Microservices", "icon": "microservices" },
+      { "name": "REST APIs", "icon": "rest" },
+      { "name": "API Gateway", "icon": "api-gateway" }
+    ]
+  },
+  {
+    "group": "Frontend Development",
+    "icon": "monitor",
+    "items": [
+      { "name": "React", "icon": "react" },
+      { "name": "TypeScript", "icon": "typescript" },
+      { "name": "JavaScript", "icon": "javascript" },
+      { "name": "Tailwind CSS", "icon": "tailwindcss" },
+      { "name": "Redux Toolkit", "icon": "redux" }
+    ]
+  },
+  {
+    "group": "Cloud & DevOps",
+    "icon": "cloud",
+    "items": [
+      { "name": "AWS", "icon": "aws" },
+      { "name": "Docker", "icon": "docker" },
+      { "name": "Kubernetes", "icon": "kubernetes" },
+      { "name": "Jenkins", "icon": "jenkins" },
+      {
+        "name": "SonarQube",
+        "icon": "sonarqube",
+        "image": null
+      }
+    ]
+  },
+  {
+    "group": "Database & Performance",
+    "icon": "database",
+    "items": [
+      { "name": "MySQL", "icon": "mysql" },
+      { "name": "PostgreSQL", "icon": "postgresql" },
+      { "name": "Redis", "icon": "redis" },
+      { "name": "Prisma", "icon": "prisma" },
+      { "name": "Indexing", "icon": "indexing" },
+      { "name": "Caching", "icon": "caching" },
+      { "name": "Query Optimization", "icon": "optimization" }
+    ]
+  },
+  {
+    "group": "Security & Payments",
+    "icon": "shield-check",
+    "items": [
+      { "name": "Spring Security", "icon": "springsecurity" },
+      {
+        "name": "JWT",
+        "icon": "jwt",
+        "image": "/images/tech-logos/jwt-io.png"
+      },
+      {
+        "name": "OAuth 2.0",
+        "icon": "oauth",
+        "image": "/images/tech-logos/oauth-net-logo.png"
+      },
+      { "name": "RBAC", "icon": "rbac" },
+      {
+        "name": "Razorpay",
+        "icon": "razorpay",
+        "image": "/images/tech-logos/razorpay-com-logo.png"
+      }
+    ]
+  },
+  {
+    "group": "Testing & Tools",
+    "icon": "flask-conical",
+    "items": [
+      { "name": "JUnit 5", "icon": "junit" },
+      { "name": "Postman", "icon": "postman" },
+      { "name": "Swagger", "icon": "swagger" },
+      { "name": "Jira", "icon": "jira" }
+    ]
+  },
+  {
+    "group": "AI & Productivity",
+    "icon": "bot",
+    "items": [
+      { "name": "ChatGPT", "icon": "openai" },
+      { "name": "Microsoft Copilot", "icon": "copilot" },
+      { "name": "Amazon Q Developer", "icon": "amazonq" },
+      { "name": "AI Integration", "icon": "ai" }
+    ]
+  }
+]

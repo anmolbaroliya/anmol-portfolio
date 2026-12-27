@@ -1,0 +1,38 @@
+
+{
+  "section": {
+    "number": "01",
+    "title": "ABOUT ME"
+  },
+  "heading": {
+    "line1": "Good software is",
+    "line2": "built with",
+    "highlight": "clarity."
+  },
+  "content": {
+    "introduction": "I enjoy solving meaningful engineering problems — from designing reliable APIs and distributed services to crafting intuitive interfaces.",
+    "description": "My work spans backend development, frontend engineering and delivery automation. I care about maintainable architecture, performance, clean code and the details that make products dependable in the real world."
+  },
+  "statistics": [
+    {
+      "value": "7+",
+      "label": "Years experience"
+    },
+    {
+      "value": "Full stack",
+      "label": "Engineering"
+    },
+    {
+      "value": "End-to-end",
+      "label": "Product thinking"
+    }
+  ],
+  "education": {
+    "icon": "graduation-cap",
+    "label": "EDUCATION",
+    "degree": "B.Tech in Computer Science & Engineering",
+    "duration": "2016 – 2020",
+    "scoreLabel": "CGPA",
+    "score": "8.9 / 10"
+  }
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Bid / No Bid Management System",
+    "category": "Professional",
+    "description": "An enterprise platform for managing business bids, evaluating opportunities and coordinating approval workflows.",
+    "highlights": [
+      "Developed bid management workflows with role-based access control.",
+      "Built dashboards with search, filtering, pagination and Excel export."
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Java",
+      "Spring Boot",
+      "MySQL"
+    ],
+    "image": "/images/projects/bid_no_bid.png"
+  },
+  {
+    "title": "Enterprise Product Comparison Platform",
+    "category": "Professional",
+    "description": "A platform for comparing competitor products based on configurable features and specifications.",
+    "highlights": [
+      "Developed dynamic product comparison and filtering features.",
+      "Optimized large dataset rendering and API request handling."
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "Microservices",
+      "REST APIs"
+    ],
+    "image": "/images/projects/competitor_comparison.png"
+  },
+  {
+    "title": "OTT Streaming Application",
+    "category": "Professional",
+    "description": "A Smart TV application supporting device activation, authentication and personalized configurations.",
+    "highlights": [
+      "Implemented device activation and configuration integrations.",
+      "Worked on debugging and production issue resolution."
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Java",
+      "Spring Boot",
+      "REST APIs"
+    ],
+    "image": "/images/projects/ott-streaming.png"
+  },
+  {
+    "title": "Crypto Portfolio Management System",
+    "category": "Personal",
+    "description": "A cryptocurrency platform for tracking digital asset holdings, market prices and portfolio performance.",
+    "highlights": [
+      "Building modular backend APIs with JWT authentication and RBAC.",
+      "Integrating live cryptocurrency prices and portfolio tracking."
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Prisma",
+      "MySQL"
+    ],
+    "image": "/images/projects/portfolio.jpg"
+  },
+  {
+    "title": "E-Commerce Microservices Platform",
+    "category": "Personal",
+    "description": "An e-commerce platform managing product catalogues, inventory, orders and payment processing through independent services.",
+    "highlights": [
+      "Developed product and order services with inventory management.",
+      "Implemented order lifecycle, expiry handling and payment integration."
+    ],
+    "stack": [
+      "Java 21",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "PostgreSQL"
+    ],
+    "image": "/images/projects/cart.png"
+  }
+]
